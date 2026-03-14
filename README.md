@@ -1,16 +1,7 @@
-# LLM Serving Lifecycle (Starter Scaffold)
+# LLM Serving
 
-This project is a minimal inference gateway for learning how an LLM request flows through a serving system.
 
-It demonstrates:
-- request validation with FastAPI + Pydantic
-- request/response persistence with SQLAlchemy
-- model routing logic based on prompt/use-case
-- prompt assembly
-- inference against local Ollama models
-- post-processing and lifecycle metadata
-
-## Lifecycle in this scaffold
+## Lifecycle of the requests
 
 1. `POST /v1/ask` receives a user prompt.
 2. Input is validated and normalized.
